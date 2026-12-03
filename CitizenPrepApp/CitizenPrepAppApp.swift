@@ -16,7 +16,7 @@ struct CitizenPrepApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ChapterListView()
+            MainTabView()
                 .preferredColorScheme(appearance.colorScheme)
         }
     }
