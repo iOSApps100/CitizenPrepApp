@@ -20,6 +20,13 @@ final class ChapterListViewModel: ObservableObject {
         self.service = service
     }
     
+    var firstChapter: Chapter? {
+        if case .loaded(let chapters) = state {
+            return chapters.first
+        }
+        return nil
+    }
+    
     func load() {
         guard case .loading = state else {return}
         do {
