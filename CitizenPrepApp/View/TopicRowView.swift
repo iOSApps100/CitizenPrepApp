@@ -7,8 +7,6 @@
 
 import SwiftUI
 
-import SwiftUI
-
 struct TopicRowView: View {
     let lessonNumber: Int
     let title: String
